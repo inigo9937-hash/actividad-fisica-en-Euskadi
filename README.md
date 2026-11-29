@@ -2,7 +2,7 @@
 
 **Un proyecto de inclusión social a través del juego, el deporte y la actividad física en Euskadi.** Incluye dossiers de diagnóstico y propuesta para Bizkaia, Gipuzkoa y Álava, un estudio comparativo con soluciones, una web prototipo con misiones interactivas y un videojuego accesible por turnos.
 
-🌐 **Ver la web:** <https://inigo9937-hash.github.io/actividad-fisica-en-Euskadi/> *(disponible cuando se active GitHub Pages; ver más abajo)*
+🌐 **Ver la web:** <https://inigo9937-hash.github.io/actividad-fisica-en-Euskadi/> 
 
 > **Estado:** prototipo y documentos de trabajo, versión de noviembre de 2026. No son publicaciones oficiales de ninguna administración.
 
